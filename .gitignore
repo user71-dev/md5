@@ -1,0 +1,10 @@
+.vs/
+.claude/
+x64/
+x86/
+Debug/
+Release/
+*.dll
+*.exe
+*.obj
+*.pdb
